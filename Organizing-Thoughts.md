@@ -10,10 +10,15 @@ So maybe I should change MeredithClikkie
 
 
 Current setup
-Organization: momentismedical  repo: momentismedical.github.io.         personal
-Organization: vesselsnapback   repo: vesselsnapback.github.io.          not sure maybe twenty one pilots
-User:         meredithclikkie  repo: breach_lab.momentismedical.dev.    twenty one pilots labs
-User:         meredithclikkie  repo: snapback.momentismedical.dev.      
+# Organization: momentismedical  repo: momentismedical.github.io.  personal
+
+# Organization: vesselsnapback   repo: vesselsnapback.github.io.   not sure maybe twenty one pilots
+
+# User:         meredithclikkie  repo: breach_lab.momentismedical.dev.  twenty one pilots labs
+
+# User:         meredithclikkie  repo: snapback.momentismedical.dev.    general data analytics
+#               links to wordpress data analysis blog, medium data analytics blog, and breach_labs
+     
 
 
 
