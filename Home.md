@@ -1,1 +1,1 @@
-Welcome to the snapback wiki!
+# Home
