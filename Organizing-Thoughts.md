@@ -18,6 +18,9 @@ Current setup
 
 # User:         meredithclikkie  repo: snapback.momentismedical.dev.    general data analytics
 #               links to wordpress data analysis blog, medium data analytics blog, and breach_labs
+
+
+The only thing is that these repos with the momentismedical.dev have meredithclikkie connected to them should I just do subdomains for the Meredithclikkies breach_lab and snapback
      
 
 
