@@ -7,3 +7,13 @@ I want something that's ok for me to include my real name and projects and then 
 
 
 So maybe I should change MeredithClikkie
+
+
+Current setup
+Organization: momentismedical  repo: momentismedical.github.io
+Organization: vesselsnapback   repo: vesselsnapback.github.io
+User:         meredithclikkie  repo: breach_lab.momentismedical.dev
+User:         meredithclikkie  repo: snapback.momentismedical.dev
+
+
+
